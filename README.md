@@ -1,48 +1,23 @@
+# Mohaned Zara
 
-<h2> Hey there! I'm Mohaned👋</h2>
+Mechatronics Engineer based in Riyadh, Saudi Arabia, working across robotics, autonomous systems, and industrial automation.
 
-<h3> 👨🏻‍💻 &nbsp;About Me </h3>
+## About
+- B.Sc. in Mechatronics Engineering, Mansoura University (2025)
+- Graduation project: autonomous multilingual tour-guide robot using ROS — my contribution was ROS integration, mapping, autonomous navigation, and high-level robot control
+- Industrial automation experience with Siemens PLC controllers, WinCC SCADA/HMI, variable-frequency drives, and classical control systems
 
-- 🤔 &nbsp; Exploring new technologies.
-- 🎓 &nbsp; Studying Mechatronics at Mansoura University.
-- 🌱 &nbsp; Learning more about Embedded Systems, Microcontroller.
-- 🫣 &nbsp; Trying to Learn more about Robotics Development.
-- ✍️ &nbsp; Pursuing Graphic Design and Reading as hobbies/side hustles.
+## Focus areas
+- ROS / ROS 2, SLAM, autonomous navigation, Gazebo and Webots simulation
+- Computer vision with OpenCV, Python and C++
+- Industrial automation: Siemens S7-1200/S7-300, TIA Portal, WinCC, Profibus/Profinet/Modbus, VFDs, EPLAN
 
-<h3> 🛠 &nbsp;Tech Stack</h3>
+## Featured work
+- **10_ROS_Projects** — ROS projects and practical exercises using ROS 1, Python, and C++
+- **Mastering_ROS_with_CPP_Python** — ROS coursework, notes, and practical exercises
+- **openCV-python** — computer vision projects and tutorials in Python
+- **Embedded_systems** — embedded systems diploma projects in C
 
-- 💻 &nbsp;
-  ![C](https://img.shields.io/badge/-C-333333?style=flat&logo=C&logoColor=007396)
-  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python&logoColor=ffde57)
-- 🛢 &nbsp;
-  ![SQLServer](https://img.shields.io/badge/-SQLServer-333333?style=flat&logo=MicrosoftSQLServerManagementStudio)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=222222)
-  ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=FCC624)
-- 🔧 &nbsp;
-  ![VS Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=vs-code&logoColor=red)
-  ![CodeBlocks](https://img.shields.io/badge/-CodeBlocks-333333?style=flat&logo=CodeBlocks)
-  ![Eclipse](https://img.shields.io/badge/-Eclipse-2C2255?style=flat&logo=eclipse-ide&logoColor=white)
-- 🖥 &nbsp;
-  ![Illustrator](https://img.shields.io/badge/-Illustrator-333333?style=flat&logo=adobe-illustrator)
-  ![Photoshop](https://img.shields.io/badge/-Photoshop-333333?style=flat&logo=adobe-photoshop)
-  ![Blender](https://img.shields.io/badge/-blender-333333?style=flat&logo=blender)
-  ![SollidWorks](https://img.shields.io/badge/-solidworks-333333?style=flat&logo=solidworks)
-
-<h3> 📫 &nbsp;How to reach me: </h3>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/mohaned-zara/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mohanedzare-blue?style=flat-square&logo=linkedin"></a>
-</p>
-
-
-
-
-
-
-
-
-
+## Contact
+- LinkedIn: https://www.linkedin.com/in/mohanedzara
+- Email: mohanedzare@gmail.com
